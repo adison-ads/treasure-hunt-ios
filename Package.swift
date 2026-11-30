@@ -1,12 +1,12 @@
-// swift-tools-version: 5.7
+// swift-tools-version: 6.4
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
-let version = "1.2.6"
-let checksum = "0b0e72f0fcd34df890ea2e8380863719fc331fbbdf29edab47d48e507be8662e"
-let baseVersion = "1.3.2"
-let nativeAdVersion = "1.3.2"
+let version = "1.3.0"
+let checksum = "8b3260d3e6f652058542cafaf30f6d048cfc88122bc946f614d12d2d4c6a3ae2"
+let baseVersion = "1.4.0"
+let nativeAdVersion = "1.4.0"
 
 let package = Package(
     name: "TreasureHuntWebtoon",
