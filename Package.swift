@@ -22,6 +22,9 @@ let package = Package(
         .package(
             url: "https://github.com/adison-ads/adison-offerwall-global-native-ad",
             exact: Version(stringLiteral: nativeAdVersion)),
+        .package(
+            url: "https://github.com/airbnb/lottie-spm",
+            from: "4.0.0"),
     ],
     targets: [
         .binaryTarget(
@@ -33,6 +36,7 @@ let package = Package(
             dependencies: [
                 .product(name: "AdisonOfferwallGlobalBase", package: "adison-offerwall-global-base"),
                 .product(name: "AdisonOfferwallGlobalNativeAd", package: "adison-offerwall-global-native-ad"),
+                .product(name: "Lottie", package: "lottie-spm"),
             ],
             path: "Sources"),
     ])
