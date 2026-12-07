@@ -3,10 +3,10 @@
 
 import PackageDescription
 
-let version = "1.3.0"
-let checksum = "8b3260d3e6f652058542cafaf30f6d048cfc88122bc946f614d12d2d4c6a3ae2"
-let baseVersion = "1.4.0"
-let nativeAdVersion = "1.4.0"
+let version = "1.3.2"
+let checksum = "095620e42b343cdcc90348e77fa34eefa29d1baa04723d1ed50ce07ce66b8853"
+let baseVersion = "1.4.4"
+let nativeAdVersion = "1.4.4"
 
 let package = Package(
     name: "TreasureHuntWebtoon",
